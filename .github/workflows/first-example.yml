@@ -5,10 +5,12 @@ on: push
 jobs: 
     first_job:
         runs-on: ubuntu-latest
-        steps: Checkout Repo
-        - uses: actions/checkout@v7
-        
-          -name: 
+        steps: 
+          - name: Checkout Repo
+            uses: actions/checkout@v7
+       
+
+         
             - name: Welcome message
               run: echo "my first github actions job"
 
